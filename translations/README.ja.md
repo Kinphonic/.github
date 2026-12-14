@@ -1,6 +1,11 @@
-# Kinphonic
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kinphonic/.github/main/brand/Lockups/Kinphonic-on-dark.png">
+    <img src="https://raw.githubusercontent.com/Kinphonic/.github/main/brand/Lockups/Kinphonic-on-light.png" alt="Kinphonic" width="288">
+  </picture>
+</p>
 
-*一つひとつの声に、居場所を。*
+<p align="center"><em>一つひとつの声に、居場所を。</em></p>
 
 [English (US)](../profile/README.md) · **日本語** · [简体中文](README.zh-CN.md)
 
@@ -21,3 +26,5 @@ Harmony は、静かに一緒に過ごせる場所がほしいという願いか
 ここでは Harmony が生まれた経緯を紹介します。サービス本体、ソースコード、会話、個別の記録は非公開です。一般の利用登録は受け付けていません。
 
 [設立の記録と開発の歩みを読む →](../record/ja.md)
+
+[シンボルに込めた思い](https://github.com/Kinphonic/.github/tree/main/brand#日本語)

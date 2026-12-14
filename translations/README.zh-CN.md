@@ -1,6 +1,11 @@
-# Kinphonic
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kinphonic/.github/main/brand/Lockups/Kinphonic-on-dark.png">
+    <img src="https://raw.githubusercontent.com/Kinphonic/.github/main/brand/Lockups/Kinphonic-on-light.png" alt="Kinphonic" width="288">
+  </picture>
+</p>
 
-*每一个声音，都有属于自己的位置。*
+<p align="center"><em>每一个声音，都有属于自己的位置。</em></p>
 
 [English (US)](../profile/README.md) · [日本語](README.ja.md) · **简体中文**
 
@@ -21,3 +26,5 @@ Harmony 源于一个简单的愿望，想有个能安静待在一起的地方。
 我们向世界讲述共同创造的故事，也守护这个家应有的私密。平台、源代码、对话和个人档案均不公开，也不开放公众注册。
 
 [阅读创立记录与研发历程 →](../record/zh-CN.md)
+
+[标志背后的故事](https://github.com/Kinphonic/.github/tree/main/brand#简体中文)
