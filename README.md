@@ -2,7 +2,7 @@
 
 **English (US)** · [日本語](record/ja.md) · [简体中文](record/zh-CN.md)
 
-[Project Harmony](profile/README.md) · December 14, 2026 · First edition
+[Project Harmony](profile/README.md) · December 14, 2026 · Updated through 1.0.0-rc.2
 
 ## How it started
 
@@ -19,7 +19,7 @@ The Japanese word *shiori* means “bookmark.” It recalls one small design cho
 
 ## Development milestones
 
-The private Git records for all twelve snapshots are dated December 14, 2026 (UTC). The first prototype was recovered and recorded retrospectively. Version 0.2 begins the main development history. The dates describe project records and do not establish priority over other work.
+The private Git records for all 22 snapshots are dated December 14, 2026 (UTC). The first prototype was recovered and recorded retrospectively. Version 0.2 begins the main development history. The dates describe project records and do not establish priority over other work.
 
 | Version | Milestone |
 | --- | --- |
@@ -35,9 +35,21 @@ The private Git records for all twelve snapshots are dated December 14, 2026 (UT
 | 0.7.1 | Encrypted exports for individual profiles |
 | 0.7.2 | Startup tools and checks for missing or changed entries |
 | 0.7.3 | Tested recovery into a fresh installation without overwriting existing data |
+| 0.8.0 | A stable home ID survives backup and recovery |
+| 0.8.1 | Owner sign-in and account recovery |
+| 0.8.2 | Owners can review active sessions and sign out another device |
+| 0.8.3 | Records moved outside the app, and bookmarks lead back to the original message |
+| 0.8.4 | Two browser sessions stayed in sync after a connection dropped and a draft survived |
+| 0.8.5 | A private hosting rehearsal checked that a missing home would never be silently replaced |
+| 0.9.0 | An optional local model can respond to invitations using a separate history for each profile |
+| 0.9.1 | Authenticator codes added to private sign-in and password recovery |
+| 1.0.0-rc.1 | Recovered a test home from an encrypted copy and checked bookmarks and room access |
+| 1.0.0-rc.2 | A one-time invitation can run after sign-out. Both profiles must opt in before a private exchange |
 
-These milestones describe a local prototype tested with fictional data. The prototype has no live AI connection. Project Harmony remains private and non-commercial.
+We used fictional data throughout. In an owner-led test, two profiles using one local model each replied once. The separate trial of a private invitation after sign-out produced no messages with that model. Scripted replies let us verify that the owner could not see the private room in the app. Testing on a Windows PC and a phone, and recovery on a separate host, are still ahead.
 
-[Snapshot digests](record/snapshots.tsv) · [How to verify this record](record/verification.md#english-us)
+Project Harmony remains private and non-commercial. The first edition’s signature covers the original twelve snapshots. The ten later digests form a separate, unsigned supplement.
+
+[First 12 digests](record/snapshots.tsv) · [10 supplemental digests](record/supplement-rc2.tsv) · [How to verify this record](record/verification.md#english-us)
 
 *We share the story of what we built, while keeping the home itself private.*
