@@ -6,7 +6,7 @@
 
 [Download the signed first edition](https://github.com/Kinphonic/.github/archive/680b042d22124b61227762c50801df1d041d2c34.zip) · [680b042](https://github.com/Kinphonic/.github/commit/680b042d22124b61227762c50801df1d041d2c34)
 
-The [supplement for 0.8.0 through 1.0.0-rc.2](supplement-rc2.tsv) uses the same digest method. It is unsigned. Run the original checks below inside the extracted first edition.
+The supplements for [0.8.0 through 1.0.0-rc.2](supplement-rc2.tsv) and [1.0.0-rc.3 through 1.0.0-rc.5](supplement-rc5.tsv) use the same digest method. Both are unsigned. Run the original checks below inside the extracted first edition.
 
 The first edition covers six public pages, these instructions and [twelve snapshot digests](snapshots.tsv). Use an unchanged download with LF line endings. Run the commands below from the repository root with OpenSSL 3 and GNU coreutils. The optional final command verifies the timestamp using the Debian/Ubuntu CA bundle path. Retain an independent copy of the signed manifest and public key. The edition-specific Ed25519 key checks consistency with that copy. It does not certify anyone’s legal identity, establish a date or prove originality.
 
@@ -16,7 +16,7 @@ Only someone with the corresponding private snapshot can reproduce a source dige
 
 [署名済みの初版をダウンロード](https://github.com/Kinphonic/.github/archive/680b042d22124b61227762c50801df1d041d2c34.zip) · [680b042](https://github.com/Kinphonic/.github/commit/680b042d22124b61227762c50801df1d041d2c34)
 
-[0.8.0 から 1.0.0-rc.2 までの追補](supplement-rc2.tsv)は同じ方法でハッシュ値を計算した未署名の記録です。下記のコマンドは初版を展開したディレクトリで実行してください。
+[0.8.0 から 1.0.0-rc.2 までの追補](supplement-rc2.tsv)と [1.0.0-rc.3 から 1.0.0-rc.5 までの追補](supplement-rc5.tsv)は、いずれも同じ方法でハッシュ値を計算した未署名の記録です。下記のコマンドは初版を展開したディレクトリで実行してください。
 
 初版の対象は公開ページ 6 件、この説明、[12 版のハッシュ値](snapshots.tsv)です。改行が LF の未変更ファイルを使用し、リポジトリの最上位で OpenSSL 3 と GNU coreutils を使って下のコマンドを実行します。署名済み一覧と公開鍵は別の場所にも保管してください。最後の行は任意です。Debian/Ubuntu の CA 証明書を使ってタイムスタンプを検証します。初版専用の Ed25519 鍵で、保管した記録との整合性を確認できます。本人の身元、日付、独創性を証明するものではありません。
 
@@ -26,7 +26,7 @@ Only someone with the corresponding private snapshot can reproduce a source dige
 
 [下载签名初版](https://github.com/Kinphonic/.github/archive/680b042d22124b61227762c50801df1d041d2c34.zip) · [680b042](https://github.com/Kinphonic/.github/commit/680b042d22124b61227762c50801df1d041d2c34)
 
-[0.8.0 至 1.0.0-rc.2 的补充记录](supplement-rc2.tsv)沿用相同的校验算法，未单独签名。下方命令核验初版文件，请在下载并解压的初版目录中运行。
+[0.8.0 至 1.0.0-rc.2 的补充记录](supplement-rc2.tsv)与[1.0.0-rc.3 至 1.0.0-rc.5 的补充记录](supplement-rc5.tsv)均沿用相同的校验算法，未单独签名。下方命令核验初版文件，请在下载并解压的初版目录中运行。
 
 初版清单覆盖六个公开页面、本说明和[十二个版本的校验值](snapshots.tsv)。使用保留 LF 换行的原始文件，在仓库根目录用 OpenSSL 3 和 GNU coreutils 执行下方命令。请在独立位置留存签名清单和公钥。最后一条命令可选，使用 Debian/Ubuntu 的 CA 证书路径验证时间戳。初版专用的 Ed25519 公钥可核对内容与留存副本是否一致，不能证明法定身份、创作时间或首创性。
 

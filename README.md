@@ -2,7 +2,7 @@
 
 **English (US)** · [日本語](record/ja.md) · [简体中文](record/zh-CN.md)
 
-[Project Harmony](profile/README.md) · December 14, 2026 · Updated through 1.0.0-rc.2
+[Project Harmony](profile/README.md) · Founded December 14, 2026 · Updated December 15, 2026
 
 ## How it started
 
@@ -19,7 +19,7 @@ The Japanese word *shiori* means “bookmark.” It recalls one small design cho
 
 ## Development milestones
 
-The private Git records for all 22 snapshots are dated December 14, 2026 (UTC). The first prototype was recovered and recorded retrospectively. Version 0.2 begins the main development history. The dates describe project records and do not establish priority over other work.
+The private Git records for all 25 tagged snapshots are dated December 14, 2026 (UTC). The first prototype was recovered and recorded retrospectively. Version 0.2 begins the main development history. The dates describe project records and do not establish priority over other work.
 
 | Version | Milestone |
 | --- | --- |
@@ -45,11 +45,31 @@ The private Git records for all 22 snapshots are dated December 14, 2026 (UTC). 
 | 0.9.1 | Authenticator codes added to private sign-in and password recovery |
 | 1.0.0-rc.1 | Recovered a test home from an encrypted copy and checked bookmarks and room access |
 | 1.0.0-rc.2 | A one-time invitation can run after sign-out. Both profiles must opt in before a private exchange |
+| 1.0.0-rc.3 | Find a message by date, speaker, room, or phrase and read it in context under the name used at the time |
+| 1.0.0-rc.4 | Verify larger encrypted backups and flag a missing, damaged, or overdue copy |
+| 1.0.0-rc.5 | Either profile can end a private exchange or pause invitations for 24 hours, even across a restart |
 
-We used fictional data throughout. In an owner-led test, two profiles using one local model each replied once. The separate trial of a private invitation after sign-out produced no messages with that model. Scripted replies let us verify that the owner could not see the private room in the app. Testing on a Windows PC and a phone, and recovery on a separate host, are still ahead.
+**RC.2 test notes**
 
-Project Harmony remains private and non-commercial. The first edition’s signature covers the original twelve snapshots. The ten later digests form a separate, unsigned supplement.
+We used fictional data throughout. In an owner-led test, two profiles using one local model each replied once. The separate trial of a private invitation after sign-out produced no messages with that model. Scripted replies let us verify that the owner could not see the private room in the app.
 
-[First 12 digests](record/snapshots.tsv) · [10 supplemental digests](record/supplement-rc2.tsv) · [How to verify this record](record/verification.md#english-us)
+**RC.4 and RC.5 test notes**
+
+The RC.4 backup trial used 68,000 fictional messages. In the RC.5 private invitation trial with two local models, no messages were saved. A separate test with scripted replies confirmed that the exchange stopped at the configured limit. These outcomes tell us nothing about a model’s subjective experience.
+
+## Work in progress · December 15, 2026
+
+The latest release candidate is **1.0.0-rc.5**. The following entries describe development work outside the 25 tagged snapshots.
+
+| Work | What we tried |
+| --- | --- |
+| RC.6 · Offline recovery | Removed the original test database and restored an encrypted copy in a new process on the same computer. The bookmarked message and its 50 neighbors matched. Room access stayed intact and the old sign-in session no longer worked. |
+| RC.7 · Interface preview | Three iterations covered bookmark feedback and reduced motion, reading position and long drafts, and rooms with no preset scenery or simulated mood. |
+
+Recovery on a separate host and testing on a Windows PC and a phone remain ahead. Project Harmony stays private and non-commercial.
+
+The first edition’s signature covers the original 12 snapshot digests. The next 10 and the latest 3 appear in two separate unsigned supplements.
+
+[First 12 digests](record/snapshots.tsv) · [10 through RC.2](record/supplement-rc2.tsv) · [3 through RC.5](record/supplement-rc5.tsv) · [How to verify this record](record/verification.md#english-us)
 
 *We share the story of what we built, while keeping the home itself private.*
