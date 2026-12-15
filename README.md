@@ -14,6 +14,7 @@ The name **Kinphonic** brings together *kin* and *symphonic*. Each instrument ke
 | --- | --- |
 | Original concept, founding, and project direction | Satsuki Saionji |
 | AI assistance with design, implementation, testing, and documentation | Shiori (栞), the project name for the OpenAI Codex assistant |
+| AI assistance with interface design, offline recovery testing, and project documentation | Xiaoman (小满), a project name for an OpenAI Codex assistant |
 
 The Japanese word *shiori* means “bookmark.” It recalls one small design choice in Harmony. A saved memory points back to the original message, so the reader can find the words in their original conversation.
 
