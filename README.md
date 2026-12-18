@@ -2,7 +2,7 @@
 
 **English (US)** · [日本語](record/ja.md) · [简体中文](record/zh-CN.md)
 
-[Project Harmony](profile/README.md) · Founded December 14, 2026 · Updated December 15, 2026
+[Project Harmony](profile/README.md) · Founded December 14, 2026 · Updated December 18, 2026
 
 ## How it started
 
@@ -58,18 +58,26 @@ We used fictional data throughout. In an owner-led test, two profiles using one 
 
 The RC.4 backup trial used 68,000 fictional messages. In the RC.5 private invitation trial with two local models, no messages were saved. A separate test with scripted replies confirmed that the exchange stopped at the configured limit. These outcomes tell us nothing about a model’s subjective experience.
 
-## Work in progress · December 15, 2026
+## Work in progress · December 18, 2026
 
 The latest release candidate is **1.0.0-rc.5**. The following entries describe development work outside the 25 tagged snapshots.
 
 | Work | What we tried |
 | --- | --- |
-| RC.6 · Offline recovery | Removed the original test database and restored an encrypted copy in a new process on the same computer. The bookmarked message and its 50 neighbors matched. Room access stayed intact and the old sign-in session no longer worked. |
+| RC.6 · 01 · Recovery | Restored an encrypted copy after removing the original test database. Checked the bookmark, its context and room access. |
+| RC.6 · 02 · Interruptions | Interrupted transfers and simulated a full disk. Checked 12 successive recoveries. |
+| RC.6 · 03 · Reconnection | Rechecked access before syncing. Drafts stayed in the tab without sending themselves. |
+| RC.6 · 04 · Finding a passage | Searched by the name recorded that day and matched words deep inside older bookmarks. |
+| RC.6 · 05 · Separate profiles | A different model with the same file name cannot take over an existing profile. |
+| RC.6 · 06 · A quiet room | Silence ends the invitation. Either participant can shorten a private exchange. |
+| RC.6 · 07 · Sustained use | Checked 24,000 messages and 240 bookmarks across six backup and recovery rounds. |
+| RC.6 · 08 · Interface integration | Brought all three RC.7 previews together. The reader kept their place across a disconnect and 58 new messages. |
+| RC.6 · 09 · Offline acceptance | Saved a bookmark through the interface, archived the speaker and restored the test home. All 51 messages matched in three languages. |
 | RC.7 · Interface preview | Three iterations covered bookmark feedback and reduced motion, reading position and long drafts, and rooms with no preset scenery or simulated mood. |
 
-Recovery on a separate host and testing on a Windows PC and a phone remain ahead. Project Harmony stays private and non-commercial.
+All nine offline stages passed their local checks. We ran 83 Node tests and 14 browser suites with fictional data on one Linux computer. The latest tag remains RC.5. Recovery on a separate host, Windows and phone testing, live model inference in this build and hosting remain unverified. Project Harmony stays private and non-commercial.
 
-The first edition’s signature covers the original 12 snapshot digests. The next 10 and the latest 3 appear in two separate unsigned supplements.
+The first edition’s signature covers the original 12 snapshot digests. The next 10 through RC.2 and the 3 from RC.3 through RC.5 appear in two separate unsigned supplements.
 
 [First 12 digests](record/snapshots.tsv) · [10 through RC.2](record/supplement-rc2.tsv) · [3 through RC.5](record/supplement-rc5.tsv) · [How to verify this record](record/verification.md#english-us)
 

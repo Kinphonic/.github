@@ -29,13 +29,17 @@ When you follow a bookmark, whose name should appear beside the words? Harmony k
 
 A private invitation can still end without a reply. Both profiles must opt in, and either can end the exchange or pause invitations for 24 hours. In one trial with two local AI models, no messages were saved. We left the conversation there.
 
-### What came back with the bookmark?
+### The same line, on a smaller screen
 
-In our **RC.6 offline drill**, we removed the original test database and restored an encrypted copy on the same computer. We checked the bookmarked line and 25 messages on either side. All 51 matched, including the names and times. The private room stayed private. Recovery on a second computer is still ahead.
+**December 18, 2026 · Harmony RC.6 · All nine offline stages complete**
 
-The **RC.7 interface preview** keeps your place when a new message arrives. It also leaves the setting of a room open. A member can describe a place, change the suggestion, or leave it undefined. The interface gives feedback on actions such as saving a bookmark. It makes no claims about how anyone feels.
+We saved a bookmark, archived the speaker’s profile and added 60 more messages. Then we backed up the test home, removed its original database and restored the encrypted copy on the same computer.
 
-Both efforts are in development. We use fictional data for testing.
+On a narrower screen, the bookmark opened the same line. In English, Japanese and Simplified Chinese, we compared all 51 messages, including the 25 on either side. The words, names and times matched. The old session was no longer valid, and the private conversation stayed private.
+
+The three **RC.7 interface previews** are now part of this build. A new message can wait while you finish reading. A room can have any setting its members describe, or none at all. The interface shows when a bookmark is saved and leaves feelings to the speaker.
+
+We used fictional records. The latest tagged release remains **1.0.0-rc.5**. Recovery on another computer and testing on physical devices are still ahead.
 
 **Private · Non-commercial · In development**
 
